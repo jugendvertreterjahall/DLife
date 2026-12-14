@@ -17,6 +17,7 @@ from datetime import datetime, date, timedelta
 from pathlib import Path
 
 import tkinter as tk
+import tkinter.font as tkfont
 from tkinter import messagebox, colorchooser, filedialog
 import customtkinter as ctk
 from PIL import Image
@@ -1178,6 +1179,25 @@ todoliste_listbox = tk.Listbox(
     borderwidth=0,
 )
 todoliste_listbox.grid(row=0, column=0, padx=(10, 6), pady=8, sticky="nsew")
+# Wunsch des Nutzers 14.12.2026: ToDo-Schrift größer und immer proportional zur Fenstergröße (Bezug: Standardgröße
+# 1400x930 logische Pixel; 0,8- bis 2,2-fach der Grundgröße, damit nichts abgeschnitten oder winzig wird).
+TODO_SCHRIFT_BASIS = 20
+_todo_schrift = tkfont.Font(family="Calibri", size=TODO_SCHRIFT_BASIS)
+todoliste_listbox.configure(font=_todo_schrift)
+
+
+def _todo_schrift_anpassen(_ereignis=None):
+    skalierung = ctk.ScalingTracker.get_window_scaling(window) or 1.0
+    breite, hoehe = window.winfo_width() / skalierung, window.winfo_height() / skalierung
+    if breite < 200 or hoehe < 200:                # Fenster noch nicht gezeichnet
+        return
+    faktor = max(0.8, min(2.2, ((breite / 1400) * (hoehe / 930)) ** 0.5))   # wächst mit der Fensterfläche
+    groesse = round(TODO_SCHRIFT_BASIS * faktor)
+    if _todo_schrift.cget("size") != groesse:
+        _todo_schrift.configure(size=groesse)
+
+
+window.bind("<Configure>", lambda e: _todo_schrift_anpassen() if e.widget is window else None, add="+")
 
 todo_progressbar = ctk.CTkProgressBar(todo_headframe, width=400, height=20, progress_color=FARBE_SIDEBAR)
 

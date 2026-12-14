@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/jugendvertreterjahall/DLife/raw/main/download/DLife-Setup-0.9.1.exe"><b>⬇ DLife für Windows herunterladen</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/jugendvertreterjahall/DLife/raw/main/download/DLife-Portable-0.9.1.zip">Tragbare Version (USB)</a>
   &nbsp;·&nbsp; <a href="#in-5-minuten-startklar">Schnellstart</a>
   &nbsp;·&nbsp; <a href="#alles-nutzen--was-du-dafür-brauchst">Alles nutzen</a>
   &nbsp;·&nbsp; <a href="#english">English</a>
@@ -67,6 +68,16 @@ Verbindungen zu fremden Diensten (Schulportal, Mail, KI-Modelle) entstehen nur, 
 
 Entfernen geht jederzeit über **Windows-Einstellungen → Apps → DLife**. Deine Daten bleiben dabei erhalten, außer du
 wählst ausdrücklich „Auch meine Daten löschen“.
+
+### Ohne Installation: tragbare Version für den USB-Stick
+
+1. **[DLife-Portable-0.9.1.zip herunterladen](https://github.com/jugendvertreterjahall/DLife/raw/main/download/DLife-Portable-0.9.1.zip)**
+   (≈ 28 MB, Prüfsumme: [`download/DLife-Portable-0.9.1.zip.sha256`](download/DLife-Portable-0.9.1.zip.sha256)).
+2. **Entpacken**, z. B. direkt auf einen USB-Stick (≈ 75 MB Platz, am besten exFAT oder NTFS).
+3. Im Ordner `DLife` **Doppelklick auf `DLife.exe`**. Es wird nichts installiert; SmartScreen fragt wie oben.
+
+Alles, was du anlegst, liegt im Ordner `DLife\Daten` neben dem Programm – du nimmst DLife samt Daten auf dem Stick
+mit. Für ein Update `python`, `programm` und `DLife.exe` durch die neue Fassung ersetzen; `Daten` bleibt, wie er ist.
 
 ## Alles nutzen – was du dafür brauchst
 
@@ -168,8 +179,11 @@ fitness, a password vault and **Jarvis**, an AI assistant that runs on your own 
 no ads, no telemetry – your data stays on your computer.
 
 - **Download:** [DLife-Setup-0.9.1.exe](https://github.com/jugendvertreterjahall/DLife/raw/main/download/DLife-Setup-0.9.1.exe)
-  (Windows 10/11, 64-bit). The installer is not yet code-signed: keep the download if your browser asks, then
-  choose *More info → Run anyway* in the SmartScreen dialog. No admin rights, no downloads, no autostart.
+  (Windows 10/11, 64-bit) or the portable
+  [DLife-Portable-0.9.1.zip](https://github.com/jugendvertreterjahall/DLife/raw/main/download/DLife-Portable-0.9.1.zip) –
+  unzip it, e.g. onto a USB stick, and run `DLife.exe`; all data stays in the `Daten` folder next to it. The programs
+  are not yet code-signed: keep the download if your browser asks, then choose *More info → Run anyway* in the
+  SmartScreen dialog. No admin rights, no downloads, no autostart.
 - **First steps:** accept the (German) terms, then a short check shows what you can optionally set up. Try the
   **demo mode** with fictional data via *Einstellungen → Hilfe & Support → Demo ansehen*.
 - **Full use:** install [Ollama](https://ollama.com) and pick a model in *Einrichtung → KI einrichten*; add a
