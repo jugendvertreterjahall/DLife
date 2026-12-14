@@ -13,7 +13,7 @@ from src.core.version import __version__
 from src.infrastructure.security.passwords import MIN_LAENGE
 from ui import theme
 
-_STANDARD_FLAECHE, _STANDARD_KARTE = "#56c15f", "#326237"
+_STANDARD_FLAECHE, _STANDARD_KARTE = "#568bc1", "#324a62"     # F32: Blau wie DLife für neue Nutzer
 
 
 def _farben() -> tuple[str, str]:

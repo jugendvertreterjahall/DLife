@@ -59,6 +59,7 @@ def test_neuer_nutzer_einfuehrung_bestaetigung_kurze_pruefung(tmp_path):
 def test_ohne_video_direkt_zur_bestaetigung(tmp_path):
     e = _lauf(_daten(tmp_path / "Daten"))
     assert e["einfuehrung"] == 0 and e["zustimmungsfenster"] == 1 and e["einrichtungscheck"] == 1
+    assert e["farben"] == {"hintergrund": "#568bc1", "seitenleiste": "#324a62", "akzent": "Blau"}   # F32: neue Nutzer starten blau
 
 
 @pytest.mark.gui
@@ -89,6 +90,20 @@ def test_demo_modus_gekennzeichnet_ohne_erststart(tmp_path):
     assert "DEMO" in e["titel"] and e["demo_banner"]
     assert e["begruessung"] == f"Willkommen bei DLife, {demo.PROFILNAME}"
     assert e["zustimmungsfenster"] == 0 and e["einrichtungscheck"] == 0 and e["protokoll_zeilen"] == 0
+    assert e["farben"] == {"hintergrund": "#568bc1", "seitenleiste": "#324a62", "akzent": "Blau"}   # wie auf den README-Bildern
+
+
+@pytest.mark.gui
+@pytest.mark.langsam
+def test_bestehendes_konto_ohne_einstellungsdatei_behaelt_sein_aussehen(tmp_path):
+    """F32: Blau gilt nur für neue Profile. Ein schon benutztes Konto ohne gespeicherte Farben bleibt grau."""
+    daten = tmp_path / "Daten"
+    (daten / "Hobby_Ordner").mkdir(parents=True)
+    (daten / "Hobby_Ordner" / "Gitarre.json").write_text(json.dumps({"typ": "hobby", "id": "x", "hobbyname": "Gitarre"}),
+                                                           encoding="utf-8")
+    e = _lauf(_daten(daten))
+    assert e["bestehende_nutzung"]
+    assert e["farben"]["hintergrund"] == "#E0E0E0" and e["farben"]["seitenleiste"] == "#BDBDBD"
 
 
 @pytest.mark.gui

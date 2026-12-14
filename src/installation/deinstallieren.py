@@ -50,7 +50,7 @@ def fehler_protokollieren(fehler: BaseException) -> Path:
 
 class Deinstallation(ctk.CTk):
     def __init__(self, installation: Path, *, registrierung=None):
-        theme.palette_uebernehmen(theme.farbwelt("#56c15f", "#326237", "#000000"))
+        theme.palette_uebernehmen(theme.farbwelt("#568bc1", "#324a62", "white"))   # F32: Blau wie DLife für neue Nutzer
         theme.standards_setzen(theme.palette)
         super().__init__()
         symbol = PROGRAMM / "Assets" / "DLife.ico"            # Abnahmetest B11: DLife-Symbol statt Standard

@@ -57,8 +57,13 @@ try:
     ergebnis["begruessung"] = g["willkommen_label"].cget("text")
     ergebnis["demo_banner"] = g["_demo_banner"] is not None
     ergebnis["bestehende_nutzung"] = g["_BESTEHENDE_NUTZUNG"]
+    ergebnis["farben"] = {"hintergrund": g["FARBE_HINTERGRUND"], "seitenleiste": g["FARBE_SIDEBAR"],
+                          "akzent": g["AKTUELLE_AKZENTFARBE"]}
     einfuehrung = fenster_der_art(EinfuehrungsFenster)
     ergebnis["einfuehrung"] = len(einfuehrung)
+    warten_bis = time.monotonic() + 6.0     # Video startet 700 ms nach dem Fenster – unter Last später
+    while einfuehrung and not VIDEO_AUFRUFE and time.monotonic() < warten_bis:
+        pumpen(0.2)
     ergebnis["video_gestartet"] = len(VIDEO_AUFRUFE)
     ergebnis["zustimmung_vor_einfuehrung"] = len(fenster_der_art(ZustimmungsFenster))
     if einfuehrung:

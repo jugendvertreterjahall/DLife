@@ -34,7 +34,7 @@ AUTOMATISCH = "DLIFE_SETUP_AUTOMATISCH"
 class Assistent(ctk.CTk):
     def __init__(self, quelle: Path, *, ziel: inst.Zielorte | None = None, registrierung=None,
                  verknuepfung=inst.verknuepfung_powershell, automatisch: bool = False):
-        theme.palette_uebernehmen(theme.farbwelt("#56c15f", "#326237", "#000000"))
+        theme.palette_uebernehmen(theme.farbwelt("#568bc1", "#324a62", "white"))   # F32: Blau wie DLife für neue Nutzer
         theme.standards_setzen(theme.palette)
         super().__init__()
         self.quelle = Path(quelle)

@@ -207,6 +207,12 @@ STANDARD_AKZENTFARBE = "Grün"
 STANDARD_HINTERGRUND = "#E0E0E0"
 STANDARD_SIDEBAR = "#BDBDBD"
 STANDARD_TEXT = "#000000"
+# F32 – Entscheidung des Nutzers 14.12.2026 („Blau als Standard“): Neue Profile und die Demo starten im blauen Schema
+# der README-Bilder. Bestehende Profile behalten ihr Aussehen – auch ohne gespeicherte Einstellungsdatei (dann gelten
+# für sie weiter die grauen Standardwerte oben).
+NEUE_NUTZER_FARBEN = {"akzentfarbe": "Blau", "background_color": AKZENTFARBEN["Blau"]["hintergrund"],
+                      "sidebar_color": AKZENTFARBEN["Blau"]["sidebar"], "text_color": "white"}
+from src.application.services.demo import ist_demo as _ist_demo_frueh
 
 hex_farbe = AKZENTFARBEN[STANDARD_AKZENTFARBE]["hintergrund"]
 verdunkelungsfaktor = 0.75  # Faktor, um die Sidebar-Farbe aus der Akzentfarbe zu berechnen
@@ -254,6 +260,8 @@ def _einstellungen_laden():
                 werte.update(json.load(f))
         except (json.JSONDecodeError, OSError):
             pass
+    elif not _BESTEHENDE_NUTZUNG or _ist_demo_frueh():
+        werte.update(NEUE_NUTZER_FARBEN)                 # F32: neues Profil → Blau statt Grau
 
     # Custom Color Logic
     custom_color = werte.get("custom_primary_color")
