@@ -1,0 +1,12 @@
+# Optionale Funktionen – DLive startet und arbeitet ohne sie; der jeweilige Bereich meldet, was fehlt.
+# Jarvis steuert Maus/Tastatur, Bildschirmfotos (getestet 0.9.54). LIZENZ BEACHTEN: zieht MouseInfo und PyMsgBox
+# nach (laut Metadaten GPLv3+) –
+# vor einer Weitergabe oder einem Verkauf klären (Entscheidung F5) oder das Paket weglassen.
+pyautogui>=0.9.54
+# Cloud-KI (getestet 2.8.0) – nur nach Freigabe externer Datenübertragung (F28b).
+anthropic>=2.8
+# Lernplan: Links aus PDF- und Word-Dateien übernehmen (in der Testumgebung nicht installiert – ungetestet).
+pypdf>=4.0
+python-docx>=1.1
+# Geschützter Speicher unter macOS/Linux (unter Windows nicht nötig: DPAPI; ungetestet).
+keyring>=24

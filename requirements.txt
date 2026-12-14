@@ -1,0 +1,15 @@
+# DLive – Pflicht-Pakete für den Betrieb (getestete Mindestfassungen).
+# Exakte geprüfte Fassungen samt allem Nachgezogenen: requirements-lock.txt
+# Optionale Funktionen: requirements-optional.txt · Entwicklung/Tests: requirements-dev.txt
+# Lizenzen: docs/DRITTANBIETER_LIZENZEN.md (neu erzeugen mit docs/lizenzliste_erzeugen.py)
+# IANA timezone database required by zoneinfo on Windows.
+tzdata>=2025.1
+# Oberfläche (CC0) und Bilder/Bildschirmfotos (MIT-CMU).
+customtkinter>=6.0
+pillow>=12.0
+# Netz: beste.schule, Microsoft Graph, YouTube-Titel beim Import (Apache-2.0 bzw. MIT).
+requests>=2.32
+urllib3>=2.0
+# Passwortmanager (E34 Paket E): AES-256-GCM und Argon2id (ab 44). Lizenz Apache-2.0 OR BSD-3-Clause;
+# zieht cffi (MIT-0) und pycparser (BSD-3-Clause) nach. Getestet mit 51.0.1.
+cryptography>=44

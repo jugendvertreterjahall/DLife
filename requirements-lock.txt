@@ -1,0 +1,17 @@
+# Exakte, geprüfte Fassungen der Pflicht-Pakete samt allem, was sie nachziehen.
+# Erzeugt von docs/lizenzliste_erzeugen.py am 12.12.2026 aus der .venv (Python 3.14.5, win32). Für reproduzierbare Installationen (z. B. USB-Stick):
+#   python -m pip install -r requirements-lock.txt
+certifi==2026.7.22
+cffi==2.1.1
+charset-normalizer==3.5.1
+cryptography==51.0.1
+customtkinter==6.0.0
+darkdetect==0.8.0
+idna==3.19
+packaging==26.2
+pillow==12.3.0
+pycparser==3.12
+requests==2.34.2
+typing_extensions==4.16.0
+tzdata==2026.4
+urllib3==2.7.0

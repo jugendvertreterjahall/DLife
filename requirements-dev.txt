@@ -1,0 +1,6 @@
+# Entwicklung und Tests (wird nicht ausgeliefert)
+-r requirements.txt
+pytest>=9.0
+# Versionsvergleich in tests/test_abhaengigkeiten.py (kommt ohnehin mit customtkinter)
+packaging>=24
+ruff>=0.17

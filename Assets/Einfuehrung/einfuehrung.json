@@ -1,0 +1,10 @@
+{
+  "_anleitung": "Einführungsvideo von DLife: Videodatei (MP4, H.264/AAC) unter dem Namen aus 'datei' in diesen Ordner legen. Optional: Vorschaubild (PNG, 16:9, z. B. 1280x720) und Untertitel (SRT, gleicher Name wie das Video, also DLife_Einfuehrung.srt). 'kapitel' mit Startzeit und Titel erscheinen im Willkommensfenster. Fehlt die Videodatei, zeigt DLife keine Einführung an. Anleitung: docs/entwicklung/EINFUEHRUNGSVIDEO.md",
+  "titel": "Willkommen bei DLife",
+  "beschreibung": "In ein paar Minuten zeige ich dir, was DLife kann und wie du am besten startest.",
+  "datei": "DLife_Einfuehrung.mp4",
+  "vorschaubild": "DLife_Einfuehrung_Vorschau.png",
+  "untertitel": "DLife_Einfuehrung.srt",
+  "dauer": "",
+  "kapitel": []
+}

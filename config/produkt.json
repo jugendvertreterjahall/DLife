@@ -1,0 +1,9 @@
+{
+  "produktname": "DLife",
+  "untertitel": "Dive in your Life",
+  "support_adresse": "SUPPORT-ADRESSE-EINTRAGEN",
+  "support_hinweis": "Fragen, Probleme oder Verbesserungsvorschläge? Kontaktiere den DLife-Support.",
+  "_anleitung": "support_adresse: E-Mail-Adresse des Anbieters (optional; Platzhalter = keine). support_url: Kontaktseite (https://…), hier die GitHub-Issues. Solange keins von beiden eingetragen ist, zeigt DLife den Hinweis, dass der Kontakt noch fehlt.",
+  "support_url": "https://github.com/jugendvertreterjahall/DLife/issues",
+  "rechteinhaber": "NiklasK. (github.com/jugendvertreterjahall)"
+}

@@ -1,0 +1,19 @@
+{
+  "_hinweis": "Versionen der Rechtstexte. Eine neue Version (z. B. 1.1) verlangt beim nächsten Start eine erneute Bestätigung. Beide Texte sind ENTWÜRFE und vor einem kommerziellen Einsatz rechtlich zu prüfen.",
+  "dokumente": [
+    {
+      "id": "nutzungsbedingungen",
+      "titel": "Nutzungsbedingungen",
+      "datei": "nutzungsbedingungen.md",
+      "version": "1.1-entwurf",
+      "stand": "13.12.2026"
+    },
+    {
+      "id": "datenschutz",
+      "titel": "Datenschutzhinweise",
+      "datei": "datenschutz.md",
+      "version": "1.1-entwurf",
+      "stand": "13.12.2026"
+    }
+  ]
+}

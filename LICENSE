@@ -1,0 +1,34 @@
+DLife – Lizenz / License
+Copyright (c) 2026 NiklasK. (github.com/jugendvertreterjahall). Alle Rechte vorbehalten. All rights reserved.
+
+DEUTSCH
+
+DLife (Programmcode, Aufbau, Benutzeroberfläche, Name, Logo, Design, Texte, Grafiken und Dokumentation) ist geistiges
+Eigentum des Rechteinhabers und urheberrechtlich geschützt.
+
+Ohne weitere Erlaubnis ist gestattet:
+  1. den Quellcode auf GitHub anzusehen und das Repository auf GitHub zu forken (im Rahmen der GitHub-Nutzungsbedingungen),
+  2. DLife für eigene, nicht-kommerzielle Zwecke zu installieren, auszuprobieren und zu nutzen,
+  3. DLife zu bewerten, z. B. im Rahmen einer Bewerbung oder einer möglichen Zusammenarbeit.
+
+Ohne vorherige schriftliche Erlaubnis des Rechteinhabers ist nicht gestattet:
+  - DLife oder Teile davon weiterzugeben, zu verkaufen, zu vermieten oder öffentlich anzubieten,
+  - DLife ganz oder teilweise in andere Produkte zu übernehmen oder veränderte Fassungen zu veröffentlichen,
+  - DLife kommerziell zu nutzen,
+  - Urheber-, Marken- und Lizenzhinweise zu entfernen oder Name und Logo von DLife zu verwenden.
+
+Bestandteile anderer Rechteinhaber (u. a. Python, Tcl/Tk und Python-Pakete) unterliegen ausschließlich ihren eigenen
+Lizenzen; siehe docs/DRITTANBIETER_LIZENZEN.md und im Programm den Ordner LIZENZEN. Diese Lizenz schränkt deren Rechte
+nicht ein.
+
+DLife wird ohne Gewähr bereitgestellt, soweit gesetzlich zulässig. Für die Nutzung des Programms gelten zusätzlich die
+Nutzungsbedingungen (rechtliches/nutzungsbedingungen.md, Entwurf). Anfragen zu weitergehenden Nutzungsrechten:
+GitHub-Issues des Repositorys.
+
+ENGLISH (summary – the German text prevails)
+
+DLife is the intellectual property of the copyright holder. You may view the source code, fork the repository on
+GitHub, and install, try and use DLife for personal, non-commercial purposes or to evaluate it. Redistribution, sale,
+commercial use, publishing modified versions, reusing parts in other products, or using the DLife name and logo
+require prior written permission. Third-party components remain under their own licenses. Provided "as is" to the
+extent permitted by law.

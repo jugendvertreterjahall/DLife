@@ -1,0 +1,17 @@
+﻿.venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+*.db
+*.db-journal
+Daten/
+
+.ruff_cache/
+.pytest_cache/
+*.tmp
+
+# E41: Demo-Modus (erfundene Beispieldaten, getrennt von Daten/)
+Demo/
+# E41: Einführungsvideo (groß) – nicht in Git, kommt aber ins Paket (packaging/usb_bauen.py)
+Assets/Einfuehrung/*.mp4
